@@ -41,3 +41,13 @@ Reward for defeat: 25 coins, 500 points
 This enemy is very difficult to kill at first, but gets much easier as you upgrade speed.
 
 However, it cannot actually kill you (it can only divide your health in half.)
+
+##Tips for killing/surviving enemies
+
++If only Enemy 1 is on the screen, kill it and claim your points and coins.
+
++If only Enemy 2 is on the screen, avoid it until an Enemy 1 appears.
+
++If both enemies are on the screen, use Enemy 1 to kill Enemy 2 and then kill Enemy 1 **UNLESS** you are still slow, in which case you should quickly kill Enemy 1 and use the coins to upgrade your speed.
+
++Keep your distance from Enemy 2. There is no reason to get close (unless you simply like living on the edge).
