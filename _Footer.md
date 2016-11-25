@@ -1,0 +1,1 @@
+Please contact me in some way before editing anything in this repository, including it's wiki.
