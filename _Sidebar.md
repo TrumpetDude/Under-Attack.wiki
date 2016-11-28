@@ -3,3 +3,7 @@ This is my first game in using pygame. It is currently unnamed. The basic premis
 [Enemies](https://github.com/TrumpetDude/Game-1/wiki/Enemies)
 
 [Stats, Mechanics, and Other Info](https://github.com/TrumpetDude/Game-1/wiki/Stats,-Mechanics,-and-Other-Info)
+
+[Powerups](https://github.com/TrumpetDude/Game-1/wiki/Powerups)
+
+[Home](https://github.com/TrumpetDude/Game-1/wiki)
