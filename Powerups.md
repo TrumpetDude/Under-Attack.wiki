@@ -22,3 +22,33 @@ Doubled speed for 500 ticks, 50 points
 
 ###Notes and tips:
 +Makes avoiding and killing Enemy 2 much easier
+
+##Double Damage
+###Image
+![Double Damage](https://github.com/TrumpetDude/Game-1/blob/master/Game1/doubleDamage.gif)
+
+###Reward for pickup: 
+
+Doubled damage for 500 ticks, 50 points
+
+###Chance of appearance:
+
+1/750
+
+###Notes and tips:
++Also doubles damage that Enemy 1 does to Enemy 2
+
+##+Health
+###Image
+![+Health](https://github.com/TrumpetDude/Game-1/blob/master/Game1/health.gif)
+
+###Reward for pickup: 
+
+5 HP, 50 points
+
+###Chance of appearance:
+
+1/1000
+
+###Notes and tips:
++Maximum of 100 HP
