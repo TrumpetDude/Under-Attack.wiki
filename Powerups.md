@@ -41,6 +41,7 @@ Doubled damage for 500 ticks, 50 points
 ##+Health
 ###Image
 ![+Health](https://github.com/TrumpetDude/Game-1/blob/master/Game1/health.gif)
+(White circle around red cross doesn't show up here)
 
 ###Reward for pickup: 
 
@@ -52,3 +53,20 @@ Doubled damage for 500 ticks, 50 points
 
 ###Notes and tips:
 +Maximum of 100 HP
+
+##Destroy Enemies
+###Image
+![Destroy Enemies](https://github.com/TrumpetDude/Game-1/blob/master/Game1/destroyEnemies.gif)
+
+###Reward for pickup: 
+
+All enemies on screen destroyed and rewards for destroying them, 50 points
+
+###Chance of appearance:
+
+1/5000
+
+###Notes and tips:
++Best reward is when both enemies are on screen
+
++Good to save until you really need it
