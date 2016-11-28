@@ -6,6 +6,8 @@
 
 +Chances of appearance and durations are in terms of ticks (iterations of the game loop)
 
++All powerups reward you with 50 points, so there is a reason to pick them up even if you don't need them.
+
 ##Double Speed
 ###Image
 ![Double Speed](https://github.com/TrumpetDude/Game-1/blob/master/Game1/doubleSpeed.gif)
