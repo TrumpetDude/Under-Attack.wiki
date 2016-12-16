@@ -6,7 +6,7 @@
 
 +Chances of appearance and durations are in terms of ticks (iterations of the game loop)
 
-+All powerups reward you with 50 points, so there is a reason to pick them up even if you don't need them.
++All powerups reward you with 50 points, so there is a reason to pick them up even if you don't need them. On level 2 however, you will need them. Trust me.
 
 ##Double Speed
 ###Image
@@ -18,7 +18,9 @@ Doubled speed for 500 ticks, 50 points
 
 ###Chance of appearance:
 
-1/750
+1/750 (Level 1)
+
+1/600 (Level 2
 
 ###Notes and tips:
 +Makes avoiding and killing Enemy 2 much easier
@@ -36,7 +38,8 @@ Doubled damage for 500 ticks, 50 points
 1/750
 
 ###Notes and tips:
-+Also doubles damage that Enemy 1 does to Enemy 2
++Also doubles damage that Enemy 1 does to Enemy 2 and makes Zombie go away faster
++Only appears in Level 1
 
 ##+Health
 ###Image
@@ -49,10 +52,14 @@ Doubled damage for 500 ticks, 50 points
 
 ###Chance of appearance:
 
-1/1000
+1/1000 (Level 1)
+
+1/800 (Level 2)
 
 ###Notes and tips:
 +Maximum of 100 HP
+
++If there is a possibility of zombie infection, save it until you really need it.
 
 ##Destroy Enemies
 ###Image
@@ -70,3 +77,5 @@ All enemies on screen destroyed and rewards for destroying them, 50 points
 +Best reward is when both enemies are on screen
 
 +Good to save until you really need it
+
++Only appears in level 1
