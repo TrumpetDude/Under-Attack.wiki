@@ -1,6 +1,6 @@
 #Powerups
 ##General info
-+All powerups move away from you at a speed of 1.
++All powerups move away from you at a speed of 1 in Level 1 and 2 in Level 2.
 
 +If a powerup is trapped against a side and you move all the way up to that side, they will move off, no longer trapped.
 
