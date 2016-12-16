@@ -1,5 +1,5 @@
 Welcome to the Game-1 wiki!
-This is my first game in using pygame. It is currently unnamed. The basic premise is to battle enemies in order to get upgrades. Upgrades are purchased using coins from enemies and pickups.
+This is my first game in using pygame. The basic premise of level 1 is to battle enemies in order to get upgrades. Upgrades are purchased using coins from enemies and pickups. In level 2, you survive as long as possible as zombies increase in number.
 
 [Level 1 Enemies](https://github.com/TrumpetDude/Game-1/wiki/Level-1-Enemies)
 
