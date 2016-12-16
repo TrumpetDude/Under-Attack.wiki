@@ -6,3 +6,5 @@ This is my first game in using pygame. It is currently unnamed. The basic premis
 [Stats, Mechanics, and Other Info](https://github.com/TrumpetDude/Game-1/wiki/Stats,-Mechanics,-and-Other-Info)
 
 [Powerups](https://github.com/TrumpetDude/Game-1/wiki/Powerups)
+
+[Level 2](https://github.com/TrumpetDude/Under-Attack/wiki/Level-2)
